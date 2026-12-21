@@ -1,0 +1,54 @@
+{
+  "conditionTypes": {
+    "PR00": "Base Price",
+    "K004": "Material Discount",
+    "K007": "Customer Discount",
+    "ZDIS": "Promo Discount",
+    "KF00": "Freight",
+    "MWST": "Output Tax",
+    "VPRS": "Internal Cost"
+  },
+  "kinak": {
+    "A": {
+      "label": "Condition exclusion item",
+      "verified": true,
+      "source": "SAP ECC / S/4HANA standard domain KINAK"
+    },
+    "K": {
+      "label": "Inactive: calculation basis",
+      "verified": true,
+      "source": "SAP ECC / S/4HANA standard domain KINAK"
+    },
+    "L": {
+      "label": "Condition exclusion header or inactive at header level",
+      "verified": true,
+      "source": "SAP ECC / S/4HANA standard domain KINAK"
+    },
+    "M": {
+      "label": "Inactive: manual entry",
+      "verified": true,
+      "source": "SAP ECC / S/4HANA standard domain KINAK"
+    },
+    "T": {
+      "label": "Inactive at header level",
+      "verified": true,
+      "source": "SAP ECC / S/4HANA standard domain KINAK"
+    },
+    "W": {
+      "label": "Document item is statistical",
+      "verified": true,
+      "source": "SAP ECC / S/4HANA standard domain KINAK"
+    },
+    "X": {
+      "label": "Inactive: formulas or incorrect",
+      "verified": true,
+      "source": "SAP ECC / S/4HANA standard domain KINAK"
+    },
+    "Y": {
+      "label": "Inactive: subsequent price",
+      "verified": true,
+      "source": "SAP ECC / S/4HANA standard domain KINAK"
+    }
+  },
+  "taxFallbackList": ["MWST", "XR1", "JR1", "JOIG", "JOCG", "JOSG"]
+}

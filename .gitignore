@@ -1,0 +1,8 @@
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+.local-test-data/
+FULL_PROJECT_CONTEXT*.md
+*.local
+.env
+.env.*
