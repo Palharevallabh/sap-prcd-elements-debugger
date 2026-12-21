@@ -2,6 +2,8 @@
 
 A zero-egress, browser-only utility for SAP SD consultants to compare two SE16N `PRCD_ELEMENTS` pricing exports side by side during upgrade regression testing or P1/P2 pricing triage.
 
+**[Open Live App](https://sap-prcd-elements-debugger.vercel.app)** — runs entirely in your browser with no installation required.
+
 ## Why It Exists
 
 Comparing multi-item `PRCD_ELEMENTS` extracts in Excel routinely breaks because `VLOOKUP` collapses duplicate `KSCHL` entries, Excel strips leading zeros from `KPOSN`/`STUNR`/`ZAEHK`, trailing-minus numbers (`500.00-`) parse as text, and naive sums include inactive (`KINAK`), statistical (`KSTAT = "X"`), or accrual (`KRUEK = "X"`) rows.
@@ -21,13 +23,31 @@ This tool handles those SE16N quirks in memory and outputs a clean variance-only
 - **Does not replace `VA03`/`VF03` Pricing Analysis.** It surfaces *what* changed—not *why*. It does not execute ABAP `VOFM` routines, reconstruct pricing subtotals (`KZWI1`–`KZWI6`), evaluate condition scales/header-to-item redistribution, or compare pricing unit/UoM (`KPEIN`/`KMEIN`) or condition record numbers (`KNUMH`).
 - **Not for production financial sign-off.** Validate root causes and final amounts directly in SAP S/4HANA.
 
-## Quick Start
+## Run Locally
+
+### Prerequisites
+
+- **Git** and **Node.js** `22.12+` (`22.12+`, `24.x`, or `26+`; required by `vitest@5.1.2`).
+- Network access to `registry.npmjs.org` and `cdn.sheetjs.com` (`xlsx` `0.20.3` is installed directly from the official SheetJS CDN and integrity-pinned in `package-lock.json`). If a corporate firewall blocks `cdn.sheetjs.com`, use the [live app](https://sap-prcd-elements-debugger.vercel.app) instead.
+
+### Install & Start
 
 ```bash
-npm install
-npm run dev      # Start local dev server
-npm run test     # Run Vitest unit tests
-npm run build    # Type-check and build production bundle
+git clone https://github.com/Palharevallabh/sap-prcd-elements-debugger.git
+cd sap-prcd-elements-debugger
+npm ci
+npm run dev
+```
+
+Open the local URL printed in your terminal (typically `http://localhost:5173`). Press `Ctrl+C` to stop the dev server.
+
+### Test & Build
+
+In the project folder (or a separate terminal):
+
+```bash
+npm run test
+npm run build
 ```
 
 Click **Load S/4HANA Demo Data** to inspect a synthetic item comparison (`000010`, EUR):
