@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SAP S/4HANA PRCD_ELEMENTS Pricing Variance Debugger logo">
+  <rect width="64" height="64" rx="14" fill="#0A6ED1" />
+  <!-- Left sheet: Order A (baseline) -->
+  <rect x="10" y="14" width="20.5" height="36" rx="4" fill="#FFFFFF" />
+  <rect x="14" y="21.5" width="12.5" height="3" rx="1.5" fill="#94A3B8" />
+  <rect x="14" y="30.5" width="9" height="3" rx="1.5" fill="#CBD5E1" />
+  <rect x="14" y="39.5" width="12.5" height="3" rx="1.5" fill="#CBD5E1" />
+  <!-- Right sheet: Order B (compared) -->
+  <rect x="33.5" y="14" width="20.5" height="36" rx="4" fill="#0F172A" />
+  <rect x="37.5" y="21.5" width="12.5" height="3" rx="1.5" fill="#475569" />
+  <rect x="37.5" y="30.5" width="12.5" height="3" rx="1.5" fill="#34D399" />
+  <rect x="37.5" y="39.5" width="9" height="3" rx="1.5" fill="#334155" />
+  <!-- Floating negative-space % pricing variance mark -->
+  <circle cx="32" cy="32" r="11.2" fill="#0A6ED1" />
+  <line x1="27.3" y1="36.7" x2="36.7" y2="27.3" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+  <circle cx="27.8" cy="27.8" r="2.2" fill="none" stroke="#FFFFFF" stroke-width="2" />
+  <circle cx="36.2" cy="36.2" r="2.5" fill="#34D399" />
+</svg>

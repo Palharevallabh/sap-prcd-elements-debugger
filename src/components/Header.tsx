@@ -1,4 +1,4 @@
-import { GitCompareArrows, RotateCcw, ShieldCheck } from 'lucide-react';
+import { RotateCcw, ShieldCheck } from 'lucide-react';
 
 interface HeaderProps {
   hasData?: boolean;
@@ -10,9 +10,13 @@ export function Header({ hasData = false, onClearSession }: HeaderProps) {
     <header className="border-b border-slate-200 bg-white">
       <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <div className="flex items-center gap-3">
-          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-sky-200 bg-sky-50 text-sky-700">
-            <GitCompareArrows className="h-5 w-5" aria-hidden="true" />
-          </div>
+          <img
+            src="/logo.svg"
+            alt=""
+            width={36}
+            height={36}
+            className="h-9 w-9 shrink-0 rounded-md"
+          />
           <div>
             <h1 className="text-base font-semibold tracking-tight text-slate-900 sm:text-lg">
               SAP S/4HANA <span className="font-mono-num text-sky-800">PRCD_ELEMENTS</span> Pricing Variance Debugger

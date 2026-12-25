@@ -1,8 +1,14 @@
 # SAP S/4HANA PRCD_ELEMENTS Pricing Variance Debugger
 
+<p align="left">
+  <img src="public/logo.svg" alt="PRCD_ELEMENTS Pricing Variance Debugger logo" width="48" height="48" />
+</p>
+
 A zero-egress, browser-only utility for SAP SD consultants to compare two SE16N `PRCD_ELEMENTS` pricing exports side by side during upgrade regression testing or P1/P2 pricing triage.
 
-**[Open Live App](https://sap-prcd-elements-debugger.vercel.app)** — runs entirely in your browser with no installation required.
+**[Open Live Zero-Egress Demo](https://sap-prcd-elements-debugger.vercel.app)** — 100% client-side (0 KB uploaded) • Includes 1-click sample dataset.
+
+![SAP S/4HANA PRCD_ELEMENTS Pricing Variance Debugger](docs/preview.png)
 
 ## Why It Exists
 
@@ -59,6 +65,10 @@ Click **Load S/4HANA Demo Data** to inspect a synthetic item comparison (`000010
 ## Configuration
 
 Condition type descriptions, standard `KINAK` domain texts, and tax fallback condition types (`MWST`, `XR1`, `JR1`, `JOIG`, `JOCG`, `JOSG`) live in [`src/config/sapPricingConfig.json`](src/config/sapPricingConfig.json).
+
+## Author
+
+Built by **Vallabh Palhare** — connect on [LinkedIn](https://www.linkedin.com/in/vallabhpalhare762/) or explore the source on [GitHub](https://github.com/Palharevallabh/sap-prcd-elements-debugger).
 
 ## License
 

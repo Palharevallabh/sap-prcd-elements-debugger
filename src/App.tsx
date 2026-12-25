@@ -293,10 +293,10 @@ export default function App() {
   }, [warningsA, warningsB, itemsA, itemsB]);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
       <Header hasData={hasData} onClearSession={handleClearSession} />
 
-      <main className="mx-auto max-w-[1440px] space-y-3.5 px-4 py-4 sm:px-6">
+      <main className="mx-auto w-full max-w-[1440px] flex-1 space-y-3.5 px-4 py-4 sm:px-6">
         <UploadZone
           labelA={labelA}
           labelB={labelB}
@@ -363,6 +363,52 @@ export default function App() {
           </div>
         )}
       </main>
+
+      <footer className="mt-8 border-t border-slate-200 bg-white">
+        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2 px-4 py-3 text-xs text-slate-500 sm:px-6">
+          <p>
+            Built by{' '}
+            <a
+              href="https://www.linkedin.com/in/vallabhpalhare762/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-slate-700 underline-offset-2 hover:text-sky-700 hover:underline focus-visible:rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+            >
+              Vallabh Palhare
+            </a>
+            <span className="mx-1.5 text-slate-300" aria-hidden="true">
+              &bull;
+            </span>
+            Verify final amounts in SAP S/4HANA.
+          </p>
+          <nav aria-label="Project links" className="flex items-center gap-3">
+            <a
+              href="https://www.linkedin.com/in/vallabhpalhare762/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-slate-600 transition-colors hover:text-sky-700 focus-visible:rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/Palharevallabh/sap-prcd-elements-debugger"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-slate-600 transition-colors hover:text-sky-700 focus-visible:rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://github.com/Palharevallabh/sap-prcd-elements-debugger/blob/main/LICENSE"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-slate-600 transition-colors hover:text-sky-700 focus-visible:rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+            >
+              MIT License
+            </a>
+          </nav>
+        </div>
+      </footer>
     </div>
   );
 }

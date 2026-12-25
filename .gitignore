@@ -6,3 +6,4 @@ FULL_PROJECT_CONTEXT*.md
 *.local
 .env
 .env.*
+launch-kit/
